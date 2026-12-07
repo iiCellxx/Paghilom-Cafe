@@ -30,10 +30,18 @@
 window.NEWS = [
   {
     type: "drink",
+    title: "Sea Salt Matcha",
+    blurb: "Slow down with a cup of Sea Salt Matcha. Earthy notes, velvety cream and a delicate sea salt finish — now pouring at our Sta. Cruz Main and Caliraya branches.",
+    image: "images/news/sea-salt-matcha.jpg",
+    alt: "Paghilom Café poster for the new Sea Salt Matcha: an iced matcha latte in a branded cup, with the word NEW",
+    link: { href: "#branches", label: "Find a branch" },
+    featured: true
+  },
+  {
+    type: "drink",
     title: "New flavors are here",
     blurb: "Mont Blanc Coffee, Vietnamese Egg Coffee, Sea Salt Latte, Biscoff Matcha, Matcha Oreo and Iced Grapefruit Black Tea have joined the menu.",
-    link: { href: "#menu", label: "See the menu" },
-    featured: true
+    link: { href: "#menu", label: "See the menu" }
   },
   { type: "drink", title: "Mont Blanc Coffee", price: 170 },
   { type: "drink", title: "Vietnamese Egg Coffee", price: 170 },
