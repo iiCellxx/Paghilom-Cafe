@@ -30,6 +30,7 @@
       <nav id="menu-nav" class="nav__links" aria-label="Primary">
         <a href="#about">Mission &amp; Vision</a>
         <a href="#menu">Menu</a>
+        <a href="#whats-new" id="news-link" hidden>What’s New</a>
         <a href="#branches">Branches</a>
         <a href="#gallery">Gallery</a>
         <a href="#visit" class="btn btn--small">Visit Us</a>
@@ -109,6 +110,18 @@
             <noscript><p class="lede">The text menu needs JavaScript. The pictures above show every item and price.</p></noscript>
           </div>
         </details>
+      </div>
+    </section>
+
+    <!-- WHAT'S NEW (filled from news.js; stays hidden when empty) -->
+    <section class="section section--white" id="whats-new" aria-labelledby="news-title" hidden>
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">What’s new</p>
+          <h2 id="news-title">Fresh at Paghilom.</h2>
+          <p class="lede">New drinks, events and treats. Dates and prices may change — please confirm in store.</p>
+        </header>
+        <div id="news-root" class="news"></div>
       </div>
     </section>
 
@@ -216,6 +229,7 @@
   </footer>
 
   <script src="menu.js"></script>
+  <script src="news.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
