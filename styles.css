@@ -170,6 +170,10 @@ address { font-style: normal; margin-bottom: 1rem; color: var(--brown-soft); }
 .news__price { font-weight: 600; font-size: 1.15rem; color: var(--brown); }
 .news__body > p:not(.news__meta) + .news__foot { margin-top: 0; }
 
+/* Portrait photos (posters) keep their shape instead of being cropped to landscape */
+.news__img.is-portrait { aspect-ratio: 4 / 5; max-height: 560px; }
+.news__img.is-portrait img { object-position: center top; }
+
 .news__card--featured { grid-column: 1 / -1; background: var(--green); color: #fff; }
 .news__card--featured .news__body { padding: clamp(26px, 4vw, 44px); }
 .news__card--featured h3 { font-size: clamp(1.7rem, 3.4vw, 2.5rem); }
@@ -183,6 +187,7 @@ address { font-style: normal; margin-bottom: 1rem; color: var(--brown-soft); }
   .news__card--featured:has(.news__img) { flex-direction: row; }
   .news__card--featured:has(.news__img) .news__img { position: relative; flex: 0 0 44%; aspect-ratio: auto; min-height: 340px; }
   .news__card--featured:has(.news__img) .news__img img { position: absolute; inset: 0; }
+  .news__card--featured:has(.news__img) .news__img.is-portrait { flex: 0 0 min(40%, 440px); aspect-ratio: 4 / 5; min-height: 0; max-height: none; }
   .news__card--featured:has(.news__img) .news__body { justify-content: center; }
 }
 

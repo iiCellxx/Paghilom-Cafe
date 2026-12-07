@@ -138,7 +138,7 @@
       when = it.time;
     }
     var img = it.image
-      ? '<figure class="news__img"><img src="' + esc(it.image) + '" alt="' + esc(it.alt || "") + '" loading="lazy" onerror="this.parentNode.remove()"></figure>'
+      ? '<figure class="news__img"><img src="' + esc(it.image) + '" alt="' + esc(it.alt || "") + '" loading="lazy" onerror="this.parentNode.remove()" onload="if(this.naturalHeight>this.naturalWidth)this.parentNode.classList.add(\'is-portrait\')"></figure>'
       : "";
     var foot = [];
     if (typeof it.price === "number") foot.push('<span class="news__price">' + peso(it.price) + "</span>");
