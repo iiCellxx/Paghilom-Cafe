@@ -93,6 +93,19 @@
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
+  /* ---------- Click header / logo -> back to top ---------- */
+  header.addEventListener("click", function (e) {
+    // Let nav links, the Visit Us button and the mobile toggle behave normally.
+    if (e.target.closest(".nav__links, .nav__toggle")) return;
+    e.preventDefault();
+    // CSS scroll-behavior handles smooth vs. instant (reduced motion).
+    window.scrollTo({ top: 0 });
+    if (history.replaceState) {
+      history.replaceState(null, "", window.location.pathname + window.location.search);
+    }
+  });
+  header.style.cursor = "pointer";
+
   /* ---------- Reveal on scroll ---------- */
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var targets = document.querySelectorAll(".section__head, .about__text, .about__media, .branch, .gallery .ph, .visit__inner > *");
